@@ -1,6 +1,0 @@
-<Solution>
-  <Folder Name="/src/">
-    <Project Path="src/AssemblyBrowser.Core/AssemblyBrowser.Core.csproj" />
-    <Project Path="src/AssemblyBrowser.Mcp/AssemblyBrowser.Mcp.csproj" />
-  </Folder>
-</Solution>
