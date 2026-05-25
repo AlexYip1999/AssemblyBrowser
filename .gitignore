@@ -1,0 +1,28 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.pdb
+*.exe
+*.deps.json
+*.runtimeconfig.json
+**/packages/
+
+## publish (build output)
+publish/
+
+## IDE
+.vs/
+.idea/
+*.swp
+*.sln.docstates
+
+## Claude Code
+.claude/
+
+## OS
+.DS_Store
+Thumbs.db
